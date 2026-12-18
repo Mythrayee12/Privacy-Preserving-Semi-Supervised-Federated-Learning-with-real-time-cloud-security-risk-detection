@@ -4,7 +4,7 @@ A comprehensive research prototype implementing **Privacy-Preserving Semi-Superv
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -43,28 +43,28 @@ Cloud environments generate massive amounts of telemetry data, but:
 
 ## Key Features
 
-### 🔒 Privacy Protection
+### Privacy Protection
 - **Differential Privacy (DP)**: Uses DP-SGD with Opacus for gradient noise injection
 - Privacy budget (ε) configuration for tunable privacy-utility tradeoff
 - No raw data shared between clients and server
 
-### 📡 Federated Learning
+### Federated Learning
 - **Manual FedAvg Aggregation**: Robust client-server training loop
 - Multi-round training with configurable local epochs
 - Server-side model averaging and validation
 
-### 🤖 Semi-Supervised Learning
+### Semi-Supervised Learning
 - **Pseudo-Labeling**: Self-training with confidence-based sample selection
 - Leverages unlabeled data to improve model robustness
 - Automatic quality filtering of pseudo-labels
 
-### ⚡ Real-Time Monitoring
+### Real-Time Monitoring
 - **Live Telemetry Generation**: Realistic cloud metrics with 7% anomaly injection rate
 - **Dynamic Risk Scoring**: Weighted formula: `(API×0.3 + CPU×0.25 + Network×0.25 + Memory×0.2)`
 - **Anomaly Detection**: 4 anomaly types (API spike, CPU spike, Network flood, Memory leak)
 - **Interactive Dashboard**: Real-time alerts, risk trends, and metrics
 
-### 📊 Comprehensive Evaluation
+### Comprehensive Evaluation
 - **Proper Train/Test Split**: Stratified split with class distribution verification
 - **Full Metrics Suite**: Accuracy, Precision, Recall, F1, ROC-AUC
 - **Class Imbalance Handling**: Realistic normal (93.8%) vs anomaly (6.2%) distribution
@@ -80,26 +80,26 @@ Cloud environments generate massive amounts of telemetry data, but:
 │                     FEDERATED SYSTEM                        │
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
-│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐  │
-│  │  Client 1    │    │  Client 2    │    │  Client N    │  │
-│  │              │    │              │    │              │  │
-│  │ • Local Data │    │ • Local Data │    │ • Local Data │  │
-│  │ • Train Loop │    │ • Train Loop │    │ • Train Loop │  │
-│  │ • DP-SGD     │    │ • DP-SGD     │    │ • DP-SGD     │  │
-│  │ • Gradients  │    │ • Gradients  │    │ • Gradients  │  │
-│  └──────────────┘    └──────────────┘    └──────────────┘  │
-│         ▲                  ▲                    ▲             │
-│         │  Send Gradients  │                   │             │
-│         └──────────────────┼───────────────────┘             │
-│                            │                                 │
-│                      ┌─────▼─────────┐                       │
-│                      │ Central Server │                       │
-│                      │                │                       │
-│                      │ • Aggregate    │                       │
-│                      │ • Average Grads│                       │
-│                      │ • Update Model │                       │
-│                      │ • Broadcast    │                       │
-│                      └────────────────┘                       │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐   │
+│  │  Client 1    │    │  Client 2    │    │  Client N    │   │
+│  │              │    │              │    │              │   │
+│  │ • Local Data │    │ • Local Data │    │ • Local Data │   │
+│  │ • Train Loop │    │ • Train Loop │    │ • Train Loop │   │
+│  │ • DP-SGD     │    │ • DP-SGD     │    │ • DP-SGD     │   │
+│  │ • Gradients  │    │ • Gradients  │    │ • Gradients  │   │
+│  └──────────────┘    └──────────────┘    └──────────────┘   │
+│         ▲                  ▲                    ▲           │
+│         │  Send Gradients  │                   │            │
+│         └──────────────────┼───────────────────┘            │
+│                            │                                │
+│                      ┌─────▼─────────┐                      │
+│                      │ Central Server │                     │
+│                      │                │                     │
+│                      │ • Aggregate    │                     │
+│                      │ • Average Grads│                     │
+│                      │ • Update Model │                     │
+│                      │ • Broadcast    │                     │
+│                      └────────────────┘                     │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 
@@ -113,7 +113,7 @@ Cloud environments generate massive amounts of telemetry data, but:
           │  • Memory Usage (40-100%)            │
           │  • Network Traffic (100-1200 MB)     │
           │                                      │
-          │  Anomalies: 7% injection rate       │
+          │  Anomalies: 7% injection rate        │
           │  • API spike, CPU spike              │
           │  • Network flood, Memory leak        │
           │                                      │
@@ -178,7 +178,7 @@ Cloud environments generate massive amounts of telemetry data, but:
    ✓ All imports successful
    ✓ Telemetry works: API=27, CPU=69.0%
    ✓ train_and_evaluate function available: True
-   ✅ Dashboard ready to run!
+     Dashboard ready to run!
    ```
 
 ---
@@ -330,10 +330,10 @@ Where:
 - **Network normalization**: `network_traffic / 12.0` (maps 0-1200 → 0-100)
 
 **Risk Levels:**
-- 🟢 **LOW** (0-25): Normal operation
-- 🟠 **MEDIUM** (25-50): Warning, monitor closely
-- 🟠 **HIGH** (50-75): Alert needed
-- 🔴 **CRITICAL** (75-100): Immediate action required
+- **LOW** (0-25): Normal operation
+- **MEDIUM** (25-50): Warning, monitor closely
+- **HIGH** (50-75): Alert needed
+- **CRITICAL** (75-100): Immediate action required
 
 ### Differential Privacy (DP)
 
@@ -561,5 +561,5 @@ For questions or issues:
 ---
 
 **Last Updated:** March 2026  
-**Status:** ✅ Production Ready - All Core Components Implemented and Tested
+**Status:**  Production Ready - All Core Components Implemented and Tested
 
